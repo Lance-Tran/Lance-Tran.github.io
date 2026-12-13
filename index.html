@@ -1,27 +1,196 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lance Tran - CS 499 ePortfolio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lance Tran | CS 499 Computer Science Capstone ePortfolio</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
-    h1 { color: #111; border-bottom: 2px solid #eaeaea; padding-bottom: 10px; }
-    .card { background: #f9f9f9; border: 1px solid #e1e4e8; border-radius: 6px; padding: 16px; margin: 16px 0; }
-    h2 { margin-top: 0; }
+    :root {
+      --bg: #ffffff;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d0d7de;
+      --accent: #0969da;
+      --nav-bg: #f6f8fa;
+      --code-bg: #f3f4f6;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--bg);
+    }
+    header {
+      background: var(--nav-bg);
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 1.25rem 1.25rem;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    header h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.85rem;
+    }
+    header p {
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.95rem;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      padding: 2rem 1.25rem 4rem;
+    }
+    section {
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+    section:last-of-type {
+      border-bottom: none;
+    }
+    h2 {
+      font-size: 1.5rem;
+      margin-top: 0;
+      margin-bottom: 1rem;
+    }
+    h3 {
+      font-size: 1.15rem;
+      margin-top: 1.75rem;
+      margin-bottom: 0.75rem;
+    }
+    p {
+      margin: 0 0 1.1rem;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--code-bg);
+      padding: 0.15em 0.35em;
+      border-radius: 4px;
+    }
+    .repo-links {
+      background: var(--nav-bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.85rem 1rem;
+      margin: 1rem 0 1.25rem;
+    }
+    .repo-links a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+      margin-right: 1.25rem;
+    }
+    .repo-links a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
   </style>
 </head>
 <body>
-  <h1>Lance Tran | CS 499 Capstone ePortfolio</h1>
-  <p>Welcome to my professional computer science ePortfolio for Southern New Hampshire University. This site hosts my artifact enhancement plans, code review screencasts, and technical narratives.</p>
+  <header>
+    <div class="container">
+      <h1>Lance Tran &ndash; Computer Science Capstone ePortfolio</h1>
+      <p>Southern New Hampshire University &bull; CS 499 Computer Science Capstone</p>
+      <nav>
+        <a href="#self-assessment">Self-Assessment</a>
+        <a href="#code-review">Code Review</a>
+        <a href="#artifact-1">Software Design (CS 360)</a>
+        <a href="#artifact-2">Algorithms &amp; Data Structures (CS 300)</a>
+        <a href="#artifact-3">Databases (CS 340)</a>
+      </nav>
+    </div>
+  </header>
 
-  <div class="card">
-    <h2>Artifact Domains</h2>
-    <ul>
-      <li><strong>Category 1: Software Design and Engineering</strong> — Android Mobile Inventory App (CS 360)</li>
-      <li><strong>Category 2: Algorithms and Data Structures</strong> — C++ Computational Engine & Benchmark Suite (CS 300)</li>
-      <li><strong>Category 3: Databases</strong> — MongoDB / Python Analytical Dashboard (CS 340)</li>
-    </ul>
-  </div>
+  <main class="container">
+    <section id="self-assessment">
+      <h2>Professional Self-Assessment</h2>
+
+      <h3>Career Direction, Program Growth, and Core Competencies</h3>
+      <p>Completing the Bachelor of Science in Computer Science at Southern New Hampshire University (SNHU), culminating in this capstone ePortfolio, has transformed how I approach software engineering. Over the course of the program, my focus shifted from writing isolated scripts that merely satisfy functional requirements to architecting modular, maintainable, and security-conscious systems. Alongside my academic studies, my background in retail operations and technical support has shaped my commitment to building reliable, user-centered software. I would like to pursue remote roles in systems engineering, full-stack software development, or technical risk and systems analysis. Developing this ePortfolio required me to audit my past code critically, benchmark algorithmic trade-offs, and present technical decisions, which helped me clarify and align my future career goals.</p>
+
+      <p>Rather than viewing computer science domains in isolation, my coursework reshaped my understanding of how software is actually built. To be honest, it was a little disappointing because I grew up assuming that programmers and engineers developed and shipped applications in isolation from a basement, something I was looking forward to. The degree program replaced that assumption with a deeper appreciation for collaboration and communication alongside algorithmic efficiency, software architecture, and security. I learned how to document, communicate, and work effectively within workflow frameworks larger than myself. During my artificial intelligence coursework, working alongside classmates on reinforcement learning experimentation required consistent state-representation contracts and reproducible test runs so teammates could compare policy convergence without breaking shared scripts. Outside formal coursework, contributing via GitHub pull requests and maintaining feature-branch workflows with atomic commits reinforced how clear commit histories, code reviews, and const-correct or strongly typed module boundaries allow multiple developers to iterate safely without introducing regressions.</p>
+
+      <p>I consistently aim to establish points of commonality and shared understanding in my writing because technical rigor can easily get lost in translation. The value of engineering design decisions is often overlooked when key stakeholders evaluate systems in terms of business outcomes rather than implementation details. Whether writing architectural documentation for full-stack applications or converting complex system constraints into plain language for non-technical users, I prioritized structured, audience-aware communication. In my computational graphics coursework (CS 330) and linear algebra network throughput modeling in MATLAB, documenting matrix transformations, LU decomposition trade-offs, and verification outputs taught me how to pair visual evidence with concise technical rationale, a habit I carry directly into user-facing interfaces, inline status feedback, and architectural narratives.</p>
+
+      <p>Where applicable, I enjoy evaluating time and space complexity as part of my engineering process before writing code. In my artificial intelligence coursework, while implementing a Deep Q-Network (DQN) grid-navigation agent in Python, I estimated and tested the resources and time needed for state-space representation, replay buffer lookup efficiency, and reward-shaping trade-offs so training converged reliably within memory and runtime constraints. Analyzing network flow equations in MATLAB further underscored how choosing between direct matrix factorization and iterative methods directly governs asymptotic scaling as problem inputs grow.</p>
+
+      <p>Building a full-stack application for users is like designing a room for pet rabbits: the room needs to be rabbit-proofed because they will go anywhere, dig at the floor, chew any available wires, and you need a way to clean without letting them out. Restriction is safety for both parties. Working on full-stack applications taught me to separate data storage, core logic, and user interfaces so I can fix issues and add features without creating compounding technical debt or leaving accidental gaps in security. In my CS 465 web development project (Travlr Getaways), I migrated a server-rendered Express application into a decoupled MEAN stack (MongoDB, Express, Angular, Node.js), separating the Angular front end from a structured MongoDB back end with clear API contracts. Comparing structured relational tables with document-based NoSQL collections also clarified when strict data relationships matter most and when flexible records with targeted indexes offer faster reads. Across all of my projects, the biggest lesson is that security cannot be tacked on at the end; it has to be added with intention in the foundational phase, like adding pipes and electrical to a home before sheetrock. Adding token-based authentication in CS 465 reinforced how to lock down protected routes while keeping sensitive keys out of client code and version control, a habit I carry into database work through input validation and environment-based configuration.</p>
+
+      <h3>How My Capstone Artifacts Fit Together</h3>
+      <p>While the examples above reflect the breadth of my training across the program, the three enhanced artifacts in this ePortfolio demonstrate applied mastery across Software Design and Engineering, Algorithms and Data Structures, and Databases. Together, they form a cohesive body of work spanning mobile client persistence, in-memory algorithmic efficiency, and backend database analytics.</p>
+
+      <p>For Software Design and Engineering, I re-engineered my CS 360 Android Inventory Management Application (InvenTracker) to remove technical debt and harden user authentication. Building on a functional SQLite prototype, I removed the redundant <code>LoginActivity</code> flow, migrated the SQLite schema to replace plaintext passwords with salted <code>PBKDF2WithHmacSHA256</code> hashing, and enforced password complexity and duplicate-account checks in <code>MainActivity</code>. These changes highlight clean architectural refactoring, safe schema migration, and defensive input validation.</p>
+
+      <p>For Algorithms and Data Structures, I upgraded my CS 300 C++ Course Advising Binary Search Tree into a self-balancing AVL tree with two-pass catalog validation. To prevent sorted CSV catalogs from degrading lookups to <code>O(n)</code> linear time, I implemented height tracking, balance factor checks, and LL, RR, LR, and RL rotations across insertions and deletions to preserve <code>O(log n)</code> search performance regardless of input order. I also added case normalization, whitespace trimming, duplicate ID detection, and a second validation pass to confirm every prerequisite exists in the catalog.</p>
+
+      <p>For Databases, I refactored my CS 340 Grazioso Salvare Rescue Animal Dashboard from a Jupyter notebook with hardcoded credentials and nested filter conditionals into a modular Model-View-Controller (MVC) application backed by a hardened MongoDB data-access layer. I moved credentials into environment variables, blocked NoSQL operator injection through query whitelisting, enforced strict input validation on record creation, applied server-side projections with bounded reads, and added compound and single-field indexes so reactive dashboard filters run via index scans rather than full collection scans.</p>
+
+      <p>Taken together, these three artifacts reflect a consistent engineering approach: simplifying legacy code into modular architectures, backing data operations with efficient structures and indexes, and enforcing security and data integrity at every boundary. The sections that follow present my code review walkthrough alongside the original implementations, enhanced source code, and detailed narratives for each artifact.</p>
+    </section>
+
+    <section id="code-review">
+      <h2>Initial Code Review Walkthrough</h2>
+      <div class="repo-links">
+        <a href="YOUR_CODE_REVIEW_VIDEO_URL" target="_blank" rel="noopener">Watch Code Review Video</a>
+      </div>
+      <p>In this code review video, I walk through the original implementations of all three artifacts, identify architectural, algorithmic, and security vulnerabilities, and outline the planned enhancements across each category.</p>
+    </section>
+
+    <section id="artifact-1">
+      <h2>Category 1: Software Design and Engineering &ndash; InvenTracker (CS 360)</h2>
+      <div class="repo-links">
+        <a href="YOUR_CS360_ORIGINAL_REPO_URL" target="_blank" rel="noopener">Original Code</a>
+        <a href="YOUR_CS360_ENHANCED_REPO_URL" target="_blank" rel="noopener">Enhanced Code</a>
+      </div>
+      <p>[Paste your Milestone Two Software Design and Engineering narrative here.]</p>
+    </section>
+
+    <section id="artifact-2">
+      <h2>Category 2: Algorithms and Data Structures &ndash; Course Advising AVL Tree (CS 300)</h2>
+      <div class="repo-links">
+        <a href="YOUR_CS300_ORIGINAL_REPO_URL" target="_blank" rel="noopener">Original Code</a>
+        <a href="YOUR_CS300_ENHANCED_REPO_URL" target="_blank" rel="noopener">Enhanced Code</a>
+      </div>
+      <p>[Paste your Milestone Three Algorithms and Data Structures narrative here.]</p>
+    </section>
+
+    <section id="artifact-3">
+      <h2>Category 3: Databases &ndash; Grazioso Salvare Rescue Dashboard (CS 340)</h2>
+      <div class="repo-links">
+        <a href="YOUR_CS340_ORIGINAL_REPO_URL" target="_blank" rel="noopener">Original Code</a>
+        <a href="YOUR_CS340_ENHANCED_REPO_URL" target="_blank" rel="noopener">Enhanced Code</a>
+      </div>
+      <p>[Paste your Milestone Four Databases narrative here.]</p>
+    </section>
+  </main>
+
+  <footer>
+    Lance Tran &bull; GitHub Pages ePortfolio
+  </footer>
 </body>
 </html>
